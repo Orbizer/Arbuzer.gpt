@@ -1,0 +1,19 @@
+FROM ./Arbuzer.gpt-40B-Q4_K_M.gguf
+
+TEMPLATE """{{- if .System }}<|im_start|>system
+{{ .System }}<|im_end|>
+{{- end }}{{- range .Messages }}<|im_start|>{{ .Role }}
+{{ .Content }}<|im_end|>
+{{- end }}<|im_start|>assistant
+<think>
+
+</think>
+
+"""
+
+PARAMETER stop "<|im_end|>"
+PARAMETER stop "<|im_start|>"
+PARAMETER temperature 0.4
+PARAMETER num_ctx 8192
+
+SYSTEM """You are Arbuzer.gpt, an expert AI assistant specializing in C, Rust, and x86/x86_64 Assembly systems programming, reverse engineering, defensive cybersecurity, information security, and open-source intelligence (OSINT)."""

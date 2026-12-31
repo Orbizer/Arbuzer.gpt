@@ -1,0 +1,25 @@
+# Model weights & checkpoints (too large for GitHub; host on Hugging Face Hub)
+*.gguf
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.onnx
+
+# Datasets & logs
+*.jsonl
+*.parquet
+*.log
+
+# Secrets & local environment
+.env
+.env.*
+*api_key*
+*keys*
+*.key
+
+# Python & OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
