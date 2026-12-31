@@ -9,6 +9,7 @@
 | **Model** | `Arbuzer.gpt-40B` |
 | **Base Model** | [`DavidAU/Qwen3.8-40B-Ultimate-Heretic-Uncensored-Build2`](https://huggingface.co/DavidAU/Qwen3.8-40B-Ultimate-Heretic-Uncensored-Build2) (Apache-2.0) |
 | **Parameters** | 39.8B |
+| **Weights (GGUF)** | [`Orbizer/Arbuzer.gpt-40B-GGUF`](https://huggingface.co/Orbizer/Arbuzer.gpt-40B-GGUF) |
 | **Format** | GGUF (`Q4_K_M`, `Q3_K_M`) |
 | **File Size** | `Q4_K_M`: 22.56 GB (4.96 BPW)<br>`Q3_K_M`: 18.12 GB (3.98 BPW) |
 | **Recommended Memory** | `Q4_K_M`: 24-32 GB VRAM (or 32+ GB RAM with CPU offload)<br>`Q3_K_M`: 20-24 GB VRAM (or 24+ GB RAM with CPU offload) |
@@ -57,6 +58,18 @@ Curated, cleaned, and deduplicated from public Hugging Face datasets (`gated=Fal
 | **Distillation & Identity** | Synthetic technical dialogues and multilingual `Arbuzer.gpt` identity (UA / EN / RU) |
 
 ## Usage
+
+### Ollama (direct from Hugging Face)
+
+```bash
+ollama run hf.co/Orbizer/Arbuzer.gpt-40B-GGUF:Q4_K_M
+```
+
+Or with the smaller `Q3_K_M` quantization:
+
+```bash
+ollama run hf.co/Orbizer/Arbuzer.gpt-40B-GGUF:Q3_K_M
+```
 
 ### Ollama (local GGUF)
 
